@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>可达鸭</title>
+  <g stroke="#242d34" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#242d34" stroke-width="1.8" d="M37 19Q31 12 25 10Q24 7 28 8Q34 9 38 15Q35 7 33 4Q34 1 37 4Q41 9 41 15Q43 8 47 6Q51 5 49 9L43 19Z"/>
+    <path fill="#f6c846" stroke-width="3.1" d="M40 16C55 15 66 25 68 39C71 52 64 65 51 69C37 75 20 71 13 60C5 50 8 36 15 26C21 19 30 16 40 16Z"/>
+    <g fill="#fffdf5" stroke-width="2.1">
+      <path d="M22 39Q24 31 33 32Q40 33 41 42Q39 47 32 47Q24 47 22 42Z"/>
+      <path d="M50 32Q55 26 61 30Q66 33 65 40Q63 44 57 43Q50 42 50 36Z"/>
+    </g>
+    <g fill="#242d34" stroke="none">
+      <ellipse cx="34" cy="39" rx="1.8" ry="2.7"/>
+      <ellipse cx="58" cy="36" rx="1.7" ry="2.5"/>
+    </g>
+    <path fill="#f2dcaa" stroke-width="2.8" d="M37 45Q43 40 48 42Q53 38 57 41Q62 45 69 46Q77 47 74 54Q69 63 52 66Q40 68 32 62Q27 59 29 54Q30 49 37 45Z"/>
+    <g fill="#796d53" stroke="none">
+      <ellipse cx="44" cy="46.5" rx="1.7" ry="1.1" transform="rotate(-23 44 46.5)"/>
+      <ellipse cx="55.5" cy="43.8" rx="1.6" ry="1"/>
+    </g>
+    <path fill="#f6c846" stroke-width="2.8" d="M18 62Q9 63 6 55Q3 46 7 39Q9 36 11 39L12 43Q13 31 17 31Q20 31 19 40Q22 34 25 36Q28 38 24 45L21 50"/>
+  </g>
+</svg>

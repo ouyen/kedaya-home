@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffcf5">
+  <meta name="description" content="Kedaya 可达鸭研习导航：常用学习与开发网站，以及 Kedaya 浏览器下载。">
+  <title>Kedaya · 可达鸭研习导航</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="kedaya-duck.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="directory.js"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <h1><img class="duck" src="kedaya-duck.svg" alt="" width="80" height="80"><span lang="en">Kedaya</span>可达鸭研习导航</h1>
+      <nav class="top-nav" aria-label="页面导航"><a href="#bookmarks">网站导航</a><a href="#downloads">下载浏览器</a></nav>
+      <label class="search" hidden>
+        <span aria-hidden="true" class="glass"></span>
+        <input id="query" type="search" aria-label="搜索已收录的网站" placeholder="查找书签" autocomplete="off">
+        <kbd aria-hidden="true">/</kbd>
+      </label>
+    </header>
+    <section class="welcome" aria-label="网页搜索">
+      <p>常用的开源、AI、论文与课程网站，收在一页。Kedaya 浏览器也从这里下载。</p>
+      <form class="web-search" action="https://www.bing.com/search" method="get" role="search" target="_blank">
+        <label for="web-query">搜索网页</label>
+        <div><input id="web-query" name="q" type="search" placeholder="用 Bing 搜索网页" autocomplete="off" required><button type="submit">搜索</button></div>
+      </form>
+    </section>
+    <div class="tools" hidden>
+      <div id="filters" role="group" aria-label="按分类筛选">
+        <button type="button" aria-pressed="true" data-group="">全部</button>
+        <button type="button" aria-pressed="false" data-group="开源开发">开源开发</button>
+        <button type="button" aria-pressed="false" data-group="人工智能">人工智能</button>
+        <button type="button" aria-pressed="false" data-group="学术文献">学术文献</button>
+        <button type="button" aria-pressed="false" data-group="课程学习">课程学习</button>
+      </div>
+      <span id="count" role="status"></span>
+    </div>
+    <ul id="bookmarks" aria-label="科研与学习书签">
+      <li data-group="开源开发" data-keywords="代码 项目 git 热门 仓库">
+        <a href="https://github.com/explore"><strong>GitHub</strong><span class="note">热门代码仓库和开源专题</span><span class="domain">github.com</span></a>
+      </li>
+      <li data-group="人工智能" data-keywords="AI huggingface 大模型 模型库">
+        <a href="https://huggingface.co/models"><strong>Hugging Face</strong><span class="note">按任务查模型，读模型说明</span><span class="domain">huggingface.co</span></a>
+      </li>
+      <li data-group="开源开发" data-keywords="国内 代码 git 码云">
+        <a href="https://gitee.com/explore"><strong>Gitee 码云</strong><span class="note">国内开发者维护的开源项目</span><span class="domain">gitee.com</span></a>
+      </li>
+      <li data-group="学术文献" data-keywords="论文 科研 paper 预印本">
+        <a href="https://arxiv.org/"><strong>arXiv</strong><span class="note">数学、物理与计算机科学预印本</span><span class="domain">arxiv.org</span></a>
+      </li>
+      <li data-group="课程学习" data-keywords="公开课 大学 慕课 mooc">
+        <a href="https://www.icourse163.org/"><strong>中国大学 MOOC</strong><span class="note">国内高校的在线课程</span><span class="domain">icourse163.org</span></a>
+      </li>
+      <li data-group="开源开发" data-keywords="编程 教程 手册 python 代码">
+        <a href="https://docs.python.org/zh-cn/3/"><strong>Python 中文文档</strong><span class="note">Python 语法、标准库和官方教程</span><span class="domain">docs.python.org</span></a>
+      </li>
+      <li data-group="课程学习" data-keywords="公开课 麻省理工 OCW">
+        <a href="https://ocw.mit.edu/"><strong>MIT OpenCourseWare</strong><span class="note">麻省理工的课程讲义、习题和试卷</span><span class="domain">ocw.mit.edu</span></a>
+      </li>
+      <li data-group="课程学习" data-keywords="入门 编程 runoob">
+        <a href="https://www.runoob.com/"><strong>菜鸟教程</strong><span class="note">编程入门教程和可以在线运行的例子</span><span class="domain">runoob.com</span></a>
+      </li>
+    </ul>
+    <div id="empty" hidden><p>没有找到匹配的书签。</p><button type="button" id="reset">显示全部</button></div>
+    <section class="downloads" id="downloads" aria-labelledby="downloads-title">
+      <div class="downloads-heading"><div><p class="eyebrow">KEDAYA</p><h2 id="downloads-title">下载 Kedaya</h2></div><p>版本 158.0.8127.92</p></div>
+      <p class="download-intro">基于 Chromium 的浏览器，预设 Bing 搜索与可达鸭研习导航主页。</p>
+      <div class="download-grid">
+        <article class="download-card"><p class="platform">Windows</p><h3>Windows 64 位</h3><p>安装程序 · 约 221 MB · 当前未做代码签名</p><a class="download-link" id="windows-download" href="https://github.com/ouyen/kedaya-releases/releases/download/v158.0.8127.92-kedaya-home.4/Kedaya-158.0.8127.92-Windows-x64-SNI-CN-Bing-Home-v4-Setup.exe">下载 Windows 安装包</a><p class="checksum"><span>SHA-256</span><code>D842ACB72401F8626915838B5F26D763D97440E9C75FDD34F774FDF1DF3BEAD2</code></p></article>
+        <article class="download-card"><p class="platform">Android</p><h3>Android ARM64</h3><p>APK 安装包 · 约 516 MB</p><a class="download-link" id="android-download" href="https://github.com/ouyen/kedaya-releases/releases/download/v158.0.8127.92-kedaya-home.4/Kedaya-158.0.8127.92-Android-arm64-SNI-CN-Bing-Home-v4.apk">下载 Android APK</a><p class="checksum"><span>SHA-256</span><code>ADCE6A2585F1675E4728C71AD686CC9CA60DF832496E4932102F31C98DA8792E</code></p></article>
+      </div>
+      <p class="download-footnote">安装前可核对上方 SHA-256。Android 首次安装时，系统可能询问是否允许从浏览器安装。</p>
+    </section>
+    <footer><span>© Kedaya · 基于 Chromium</span><a href="open-source-notices.txt">开源许可与署名</a><span>书签链接核验于 <time datetime="2026-12-02">2026 年 12 月 2 日</time></span></footer>
+  </main>
+</body>
+</html>
