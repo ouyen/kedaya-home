@@ -1,4 +1,6 @@
 {
   "windows": "https://github.com/ouyen/kedaya-releases/releases/download/v158.0.8127.92-kedaya-github-home.5/Kedaya-158.0.8127.92-Windows-x64-SNI-CN-Bing-GitHub-Home-v5-Setup.exe",
-  "android": "https://github.com/ouyen/kedaya-releases/releases/download/v158.0.8127.92-kedaya-github-home.5/Kedaya-158.0.8127.92-Android-arm64-SNI-CN-Bing-GitHub-Home-v5.apk"
+  "android": "https://github.com/ouyen/kedaya-releases/releases/download/v158.0.8127.92-kedaya-github-home.5/Kedaya-158.0.8127.92-Android-arm64-SNI-CN-Bing-GitHub-Home-v5.apk",
+  "windowsQuark": "https://pan.quark.cn/s/7334b587e6d2",
+  "androidQuark": "https://pan.quark.cn/s/cdb7c0d67f24"
 }

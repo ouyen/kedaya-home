@@ -52,7 +52,11 @@ fetch('release.json', { cache: 'no-store' })
       const link = document.querySelector(`#${platform}-download`);
       link.href = url;
       link.removeAttribute('aria-disabled');
-      link.textContent = `下载 ${platform === 'windows' ? 'Windows 安装包' : 'Android APK'}`;
+      link.textContent = 'GitHub 直链下载';
+      const quarkUrl = release[`${platform}Quark`];
+      if (typeof quarkUrl === 'string' && /^https:\/\//.test(quarkUrl)) {
+        document.querySelector(`#${platform}-quark`).href = quarkUrl;
+      }
     }
   })
   .catch(() => {});

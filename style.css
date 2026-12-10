@@ -85,6 +85,9 @@ footer { margin-top: 24px; color: var(--muted); font-size: .84375rem; line-heigh
 .download-card { min-width: 0; border: 1px solid #e6d9b7; border-top: 4px solid #f6c846; border-radius: 12px; background: white; padding: 25px; }
 .download-card h3 { font-size: 1.35rem; margin: 0; }
 .download-card > p:nth-of-type(2) { color: var(--muted); margin: 4px 0 20px; }
+.download-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.download-link-secondary { background: white; color: #242d34; }
+.download-link-secondary[href]:hover { background: #f5f0df; }
 .download-link[aria-disabled="true"] { border-color: #e4eae5; background: #e4eae5; color: #4f5a53; cursor: default; }
 .checksum { border-top: 1px solid var(--rule); padding-top: 15px; margin: 22px 0 0; }
 .checksum span { display: block; color: var(--muted); font-size: .77rem; font-weight: 700; }
